@@ -1,1 +1,1 @@
-Welcome to the RPG wiki!
+Herzlich Willkommen auf der Anorak21 Game Wiki Seite.
